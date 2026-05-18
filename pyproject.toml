@@ -1,0 +1,26 @@
+[project]
+name = "ai-examiner"
+version = "0.1.0"
+description = "AI Examiner Agent — LPNU NLP course assignment"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "gradio>=6.14.0",
+    "openai>=2.37.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.13",
+    "ty>=0.0.37",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ty.src]
+include = ["examiner", "app.py"]
